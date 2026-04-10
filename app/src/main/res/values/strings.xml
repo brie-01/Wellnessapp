@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">WellnessApp_Britney</string>
+    <string name="meditationDescription">
+        Benefits of Meditation:
+            \n1) Reduces Stress and Anxiety
+            \n2) Improved Focus and Attention
+            \n3) Enhanced Emotional Health
+            \n4) Better Productivity
+            \n5) Immune System Boost
+
+    </string>
+    <string name="hydration_alertDescription">
+        Proper Hydration:
+         \n1)Improved Cognitive Function and Mood
+         \n2)Boosted Energy levels
+         \n3)Increased Physical performance
+         \n4)Headache prevention
+         \n5)Improved Skin Health
+    </string>
+    <string name="start_exerciseDescription">
+        Five Daily Exercise Routines:
+            \n1)Squats
+            \n2)Push-ups
+            \n3)Planks
+            \n4)Lunges
+            \n5)Rows
+    </string>
+    <string name="daily_motivationDescription">
+        Daily Motivation for good health:
+        Prioritize your health daily by viewing it as an investment, not a chore. "Take care of your body, it's the only place you have to live". Consistency over perfection—small daily habits like moving more and eating well create lasting wellness, far outweighing sporadic efforts. You are worth the effort.
+    </string>
+    <string name="healthy_recipesDescription">
+        \n1)Vegetable and Fiber Focus: Recipes like Roasted Vegetable Stews (utilizing butternut squash and peppers) or Black Bean and Corn Salads increase daily fiber intake.
+        \n2)Lean Protein and Grains: Incorporating items like chicken breast, salmon, lentils, and brown rice supports a balanced diet.
+        \n3)Nutritious Swaps: Using yogurt instead of mayo, or peanut butter instead of tahini, provides creamy textures with healthier fat profiles.
+        \n4)Flavor-Packed Techniques: Roasting vegetables with herbs and spices (coriander, paprika) or adding fresh citrus (lime juice/zest) enhances flavor without extra calories.
+        \n5)Quick and Accessible: Many recipes, such as Chickpea Curry or 5-minute pizzas on wholemeal pitta, are designed for quick preparation
+    </string>
+</resources>
